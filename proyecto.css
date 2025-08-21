@@ -1,0 +1,121 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+body {
+  background-image: url(background.png);
+  font-family: sans-serif;
+}
+.padre {
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+  margin: 40px 40px 0px 20px;
+  border-radius: 2px;
+  height: 30px;
+}
+.buttondownload {
+  background: #5956e9;
+  color: white;
+  border-radius: 2px;
+  border: none;
+  margin-right: 10px;
+}
+.menu {
+  margin-left: 10px;
+  margin-top: 4px;
+}
+.firstwhiteblock {
+  height: 60px;
+  width: 100px;
+  background-color: white;
+  margin-top: 30px;
+  border-radius: 2px;
+  z-index: 1;
+}
+.padre-2 {
+  display: flex;
+  justify-content: center;
+  margin-top: -75px;
+}
+.logo {
+  width: 79px;
+  height: 12px;
+  margin-top: 23px;
+  margin-left: 10px;
+}
+.secondwhiteblock {
+  width: 323px;
+  height: 318px;
+  background-color: white;
+  margin-top: 208px;
+  position: absolute;left: 15%;
+  position: relative;
+  z-index: 2;
+}
+.secondwhiteblockh3 {
+  color: #5956e9;
+  margin-left: 34px;
+  size: 25px;
+  line-height: 37.5px;
+  font-family: sans-serif;
+}
+.secondwhiteblockp {
+  margin-left: 34px;
+  margin-right: 7px;
+  line-height: 24px;
+  size: 16px;
+}
+#hola {
+  color: black;
+  margin-left: 34px;
+  line-height: 30px;
+  margin-top: 20px;
+}
+.daco {
+  width: 230px;
+  margin-left: 34px;
+}
+.violetblock {
+  width: 323px;
+  height: 358px;
+  background-color: #7472ff00;
+  margin-top: -340px;
+  border: solid #7572ff;
+  border-width: 10px;
+  margin-left: 36px;
+  z-index: 1;
+  position: absolute;
+  position: absolute;left: 15%;
+}
+.mobile {
+  width: 466px;
+  height: 521px;
+  position: absolute;left: 20%;
+  margin-top: 50px;
+}
+.app-div {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  position: absolute;top: 190%
+}
+.second-text{
+  width: 300px;
+  size: 16px;
+  line-height: 24px;
+  margin-left: 22px;
+}
+.second-textdiv{
+display: flex;
+position: absolute;left: 20%;
+position: absolute;top: 200%;
+}
+.sectionphone{
+position: absolute;
+}
+.secondmobile{
+  width: 238px;
+  height: 324px;
+}
